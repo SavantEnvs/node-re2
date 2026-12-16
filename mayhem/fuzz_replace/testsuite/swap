@@ -1,0 +1,3 @@
+(\w+)\s(\w+)
+$2, $1
+John Smith and Jane Doe
